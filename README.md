@@ -75,3 +75,7 @@ sddm/        login theme installer
 
 ## License
 GPL-3.0
+
+
+---
+Contributions and suggestions are welcome. ⭐
